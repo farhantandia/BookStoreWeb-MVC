@@ -10668,19 +10668,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\farha\\.nuget\\packages\\": {}
+    "C:\\Users\\ASUS\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj",
+      "projectUniqueName": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj",
       "projectName": "BookStore.Utility",
-      "projectPath": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj",
-      "packagesPath": "C:\\Users\\farha\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\obj\\",
+      "projectPath": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj",
+      "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+      "outputPath": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\farha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -10783,7 +10783,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.401\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.403\\RuntimeIdentifierGraph.json"
       }
     }
   }

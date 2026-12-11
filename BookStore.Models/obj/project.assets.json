@@ -11993,19 +11993,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\farha\\.nuget\\packages\\": {}
+    "C:\\Users\\ASUS\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\BookStore.Models.csproj",
+      "projectUniqueName": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\BookStore.Models.csproj",
       "projectName": "BookStore.Models",
-      "projectPath": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\BookStore.Models.csproj",
-      "packagesPath": "C:\\Users\\farha\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\obj\\",
+      "projectPath": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\BookStore.Models.csproj",
+      "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+      "outputPath": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Models\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\farha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -12019,8 +12019,8 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj": {
-              "projectPath": "C:\\Users\\farha\\Documents\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj"
+            "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj": {
+              "projectPath": "D:\\GitHub\\BookStoreWeb-MVC\\BookStore.Utility\\BookStore.Utility.csproj"
             }
           }
         }
@@ -12108,7 +12108,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.401\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.403\\RuntimeIdentifierGraph.json"
       }
     }
   }
